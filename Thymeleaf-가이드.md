@@ -106,16 +106,16 @@ Controller에서 전달한 값이 그대로 표시됨
 
 8. **참고자료**
 
-Thymeleaf 공식 사이트
+* Thymeleaf 공식 사이트
 https://www.thymeleaf.org/
 
-Spring Boot + Thymeleaf 공식 가이드
+* Spring Boot + Thymeleaf 공식 가이드
 https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#using.build-systems
 
-Thymeleaf 문법 기본 가이드
+* Thymeleaf 문법 기본 가이드
 https://www.thymeleaf.org/doc/tutorials/3.1/usingthymeleaf.html
 
-Thymeleaf Layout Dialect
+* Thymeleaf Layout Dialect
 https://ultraq.github.io/thymeleaf-layout-dialect/
 
 ---

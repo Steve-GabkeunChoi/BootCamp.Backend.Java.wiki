@@ -443,12 +443,3 @@ return "post/detail";  // detail.html
 * Layout Dialect: [https://ultraq.github.io/thymeleaf-layout-dialect/](https://ultraq.github.io/thymeleaf-layout-dialect/)
 
 ---
-
-# ✔ 필요한 경우 아래 버전도 만들어줄 수 있음
-
-* **입문자용 1페이지 요약 버전**
-* **Spring Boot + CRUD 실전 예제 버전**
-* **템플릿 오류 해결만 정리한 Troubleshooting 버전**
-* **Wiki 항목 여러 페이지로 나누는 구조 설계**
-
-원하는 스타일 있으면 알려줘!

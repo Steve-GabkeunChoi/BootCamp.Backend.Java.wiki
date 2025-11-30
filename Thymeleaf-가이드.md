@@ -74,22 +74,22 @@ HTML 태그 내부에 모델 데이터를 삽입할 때 사용
 5. **Controller와 View 연동**
 
 **Controller 예시**
-Model 객체에 값을 담아 Thymeleaf 템플릿에 전달
+*Model 객체에 값을 담아 Thymeleaf 템플릿에 전달
 
 **HTML 예시**
 `<p th:text="${name}"></p>`
-Controller에서 전달한 값이 그대로 표시됨
+*Controller에서 전달한 값이 그대로 표시됨
 
 ---
 
 6. **레이아웃 구성 예시**
 
-*Fragment 방식**
+**Fragment 방식**
 `th:replace`, `th:insert` 사용
-공통 헤더/푸터 분리 가능
+*공통 헤더/푸터 분리 가능
 
-*Thymeleaf Layout Dialect 방식**
-레이아웃 템플릿을 지정하고 특정 부분만 바꿔서 렌더링
+**Thymeleaf Layout Dialect 방식**
+*레이아웃 템플릿을 지정하고 특정 부분만 바꿔서 렌더링
 
 ---
 

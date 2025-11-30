@@ -84,11 +84,11 @@ Controller에서 전달한 값이 그대로 표시됨
 
 6. **레이아웃 구성 예시**
 
-**(1) Fragment 방식**
+*Fragment 방식**
 `th:replace`, `th:insert` 사용
 공통 헤더/푸터 분리 가능
 
-**(2) Thymeleaf Layout Dialect 방식**
+*Thymeleaf Layout Dialect 방식**
 레이아웃 템플릿을 지정하고 특정 부분만 바꿔서 렌더링
 
 ---
